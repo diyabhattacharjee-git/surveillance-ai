@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ──────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background-color: #020817;
+  color: #cbd5e1;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ──────────────────────────── */
+::-webkit-scrollbar        { width: 3px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: rgba(34,211,238,0.18); border-radius: 2px; }
+
+/* ── Dot grid background ────────────────── */
+.dot-grid {
+  background-image: radial-gradient(rgba(34,211,238,0.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* ── Corner bracket helpers ─────────────── */
+.corner-tl { border-top: 2px solid; border-left:  2px solid; }
+.corner-tr { border-top: 2px solid; border-right: 2px solid; }
+.corner-bl { border-bottom: 2px solid; border-left:  2px solid; }
+.corner-br { border-bottom: 2px solid; border-right: 2px solid; }
+
+/* ── Glow effects ───────────────────────── */
+.glow-red  { box-shadow: 0 0 18px rgba(239,68,68,0.18), inset 0 0 12px rgba(239,68,68,0.04); }
+.glow-cyan { box-shadow: 0 0 18px rgba(34,211,238,0.14), inset 0 0 12px rgba(34,211,238,0.04); }
